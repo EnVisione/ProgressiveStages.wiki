@@ -39,3 +39,10 @@ Independent downloads from CurseForge and Modrinth are byte-identical. Their SHA
 ## Support
 
 Search the [issue tracker](https://github.com/MCEnvision/ProgressiveStages/issues) before reporting a problem. Include the exact mod version, NeoForge version, reproducible steps, relevant logs, installed integrations, and whether the failure occurs on a dedicated server, an integrated server, or both.
+
+
+## Current 3.0.5 development
+
+- [Interaction locks](Interaction-Locks)
+- [Selling Bin interaction repair](Selling-Bin-Interaction-Repair)
+- [Tracked documentation](https://github.com/MCEnvision/ProgressiveStages/tree/master/docs)
