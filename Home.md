@@ -48,4 +48,6 @@ Search the [issue tracker](https://github.com/MCEnvision/ProgressiveStages/issue
 - [Progression scopes and ownership](Progression-Scopes)
 - [Progression ownership verification](Progression-Ownership-Verification)
 - [LuckPerms bridge](LuckPerms-Bridge)
+- [Easy Builder 3.0.5](Easy-Builder-3.0.5)
+- [3.0.5 acceptance record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-acceptance.md)
 - [Tracked documentation](https://github.com/MCEnvision/ProgressiveStages/tree/master/docs)
