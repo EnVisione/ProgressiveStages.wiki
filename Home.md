@@ -47,4 +47,5 @@ Search the [issue tracker](https://github.com/MCEnvision/ProgressiveStages/issue
 - [Selling Bin interaction repair](Selling-Bin-Interaction-Repair)
 - [Progression scopes and ownership](Progression-Scopes)
 - [Progression ownership verification](Progression-Ownership-Verification)
+- [LuckPerms bridge](LuckPerms-Bridge)
 - [Tracked documentation](https://github.com/MCEnvision/ProgressiveStages/tree/master/docs)
