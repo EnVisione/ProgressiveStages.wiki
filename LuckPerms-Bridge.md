@@ -49,3 +49,18 @@ Use the bounded permissions capture when diagnosing a provider or stage mapping.
 Provider absence, a missing group, or a failed reload leaves the last valid stage state and source configuration intact. Captures contain bounded state and redact sensitive values. Do not share permission trees, credentials, private addresses, whole inventories, or complete TOML files.
 
 See the tracked [LuckPerms troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/luckperms.md) and [verification record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/luckperms-bridge.md) for limits, artifact identities, and the current verification boundary.
+
+## Current integration verification
+
+The repairs merged in [pull request 55](https://github.com/MCEnvision/ProgressiveStages/pull/55) keep
+published permissions valid when an unrelated player changes a personal stage or permission.
+Native context changes reconcile the affected player without repeatedly responding to the bridge's
+own context notifications.
+
+Tests with LuckPerms 5.4.150 verify independent player permissions and synchronized access across
+survival and creative mode changes. An authenticated player also verified login, synchronized rank
+loss and permanent retention on an earlier development candidate. The complete provider lifecycle,
+native command matrix and authenticated two player acceptance remain tracked in
+[issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). See the
+[current repair evidence](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
+for the exact verification limits.

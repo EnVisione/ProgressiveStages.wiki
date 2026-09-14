@@ -43,6 +43,11 @@ Search the [issue tracker](https://github.com/MCEnvision/ProgressiveStages/issue
 
 ## Current 3.0.5 development
 
+The editor and permission repairs in [pull request 55](https://github.com/MCEnvision/ProgressiveStages/pull/55)
+are merged into `master`. Remaining final browser, gameplay, permission and multiplayer verification
+is consolidated in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). This tracking
+change does not mark those checks as passed.
+
 - [Interaction locks](Interaction-Locks)
 - [Selling Bin interaction repair](Selling-Bin-Interaction-Repair)
 - [Progression scopes and ownership](Progression-Scopes)
@@ -50,4 +55,5 @@ Search the [issue tracker](https://github.com/MCEnvision/ProgressiveStages/issue
 - [LuckPerms bridge](LuckPerms-Bridge)
 - [Easy Builder 3.0.5](Easy-Builder-3.0.5)
 - [3.0.5 acceptance record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-acceptance.md)
+- [Editor and permission repair verification](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
 - [Tracked documentation](https://github.com/MCEnvision/ProgressiveStages/tree/master/docs)

@@ -27,6 +27,21 @@ Selective item rules require a nonempty held stack, and the optional insertion p
 matching `item_into_inventory` rule for an already open menu.
 
 Use the tracked [Easy Builder troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/easy-builder.md)
-for source recovery, validation, and loopback session guidance. The merged candidate was verified
-through the packaged Brave editor with visible ownership, LuckPerms, command gate, and interaction
-controls. No platform release was published.
+for source recovery, validation, and loopback session guidance.
+
+## Editor repairs and verification
+
+[Pull request 55](https://github.com/MCEnvision/ProgressiveStages/pull/55) is merged into `master`.
+Rule edits preserve untouched selectors, nested conditions, exceptions and presentation settings.
+Stage ownership stays separate from rule lifetime, classic edits retain their enforcement, weather
+conditions use the accepted field, and schema 4 attributes are saved in the rules file. Unsupported
+crafting combinations and destructive conversions are rejected before they replace working rules.
+Runtime restrictions check the action selected in the editor. Editor responses also complete while
+the Minecraft window is hidden.
+
+The repair passed 424 Java tests, 154 editor tests and 119 required server GameTests. An earlier
+development candidate passed an authenticated Brave create, configure, validate and apply journey.
+That observation does not establish the complete final candidate browser and gameplay matrix.
+The [verification record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
+separates artifact identities and observed results. Remaining acceptance and user feedback are tracked
+in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56).
