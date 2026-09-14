@@ -22,8 +22,11 @@ permissions remain required.
 
 The interaction builder covers item on block, block right click, item on entity, and item into
 inventory definitions. Selling Bin presets use `tag:c:armors` or `all:*` with the exact
-`id:selling_bin:selling_bin` target.
+`id:selling_bin:selling_bin` target. Whole block `all:*` rules also gate empty hand menu opens.
+Selective item rules require a nonempty held stack, and the optional insertion pairing adds the
+matching `item_into_inventory` rule for an already open menu.
 
 Use the tracked [Easy Builder troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/easy-builder.md)
-for source recovery, validation, and loopback session guidance. The candidate is merged and tagged
-for verification, with no platform release published.
+for source recovery, validation, and loopback session guidance. The merged candidate was verified
+through the packaged Brave editor with visible ownership, LuckPerms, command gate, and interaction
+controls. No platform release was published.
