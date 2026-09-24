@@ -59,8 +59,10 @@ own context notifications.
 
 Tests with LuckPerms 5.4.150 verify independent player permissions and synchronized access across
 survival and creative mode changes. An authenticated player also verified login, synchronized rank
-loss and permanent retention on an earlier development candidate. The complete provider lifecycle,
-native command matrix and authenticated two player acceptance remain tracked in
-[issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). See the
+loss and permanent retention on an earlier development candidate. The maintainer subsequently
+approved the remaining provider, command and multiplayer acceptance
+in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). The
+[completion record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-completion.md)
+identifies the released artifact and distinguishes that acceptance from the recorded test runs. See the
 [current repair evidence](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
 for the exact verification limits.

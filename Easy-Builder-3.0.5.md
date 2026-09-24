@@ -1,6 +1,6 @@
 # Easy Builder 3.0.5
 
-The 3.0.5 development candidate adds an Access tab to the authenticated editor. The tab guides
+Version 3.0.5 adds an Access tab to the authenticated editor. The tab guides
 ownership, optional LuckPerms mappings, command gates, and direct interactions while retaining the
 existing source and review workflow.
 
@@ -43,5 +43,8 @@ The repair passed 424 Java tests, 154 editor tests and 119 required server GameT
 development candidate passed an authenticated Brave create, configure, validate and apply journey.
 That observation does not establish the complete final candidate browser and gameplay matrix.
 The [verification record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
-separates artifact identities and observed results. Remaining acceptance and user feedback are tracked
-in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56).
+separates artifact identities and observed results. The maintainer subsequently approved the
+remaining acceptance in
+[issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). The issue is closed, and the
+[completion record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-completion.md)
+identifies the final published build.

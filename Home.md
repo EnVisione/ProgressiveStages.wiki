@@ -13,13 +13,21 @@ The tracked repository documents are authoritative. Wiki pages summarize and org
 
 ## Current Release
 
-ProgressiveStages 3.0.4-fix is the current stable release for Minecraft 1.21.1 on NeoForge. It includes the complete 3.0.4 authoring and reliability update and fixes survival armor-slot placement when no matching inventory insertion rule applies. Configured `item_into_inventory` rules remain enforced.
+ProgressiveStages 3.0.5 is the current release for Minecraft 1.21.1 on NeoForge. It includes the
+Selling Bin interaction repairs, personal profession stages, optional LuckPerms integration,
+command gates, and the complete Easy Builder controls. The maintainer approved the remaining
+acceptance in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56).
 
-* [CurseForge file 8810275](https://www.curseforge.com/minecraft/mc-mods/progressivestages/files/8810275)
-* [Modrinth version FWSVEj4J](https://modrinth.com/mod/progressivestages/version/FWSVEj4J)
-* [Signed source tag v3.0.4-fix](https://github.com/MCEnvision/ProgressiveStages/tree/v3.0.4-fix)
+* [CurseForge file 8882278](https://www.curseforge.com/minecraft/mc-mods/progressivestages/files/8882278)
+* [Modrinth version pZlloUS8](https://modrinth.com/mod/progressivestages/version/pZlloUS8)
+* [Signed source tag v3.0.5](https://github.com/MCEnvision/ProgressiveStages/tree/v3.0.5)
+* [Release and completion record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-completion.md)
 
-Independent downloads from CurseForge and Modrinth are byte-identical. Their SHA-256 is `8fb519f53f3d3db6c2160577c479b0b55263ec8c3e63331807ce80878e1e541d`. The complete SHA-512 and release evidence are in the tracked release record.
+Independent downloads at publication matched SHA256
+`8f393cd650ad4227c6b11e4c32d86b1a95a4a3f9a3f70feae1309283e499005c`.
+The completion record separates automated results, historical observations, and maintainer
+reported acceptance. Completed planning files are retired; technical guidance and verification
+history remain available.
 
 ## Planning and Delivery
 
@@ -32,7 +40,7 @@ Independent downloads from CurseForge and Modrinth are byte-identical. Their SHA
 
 * [Actions](https://github.com/MCEnvision/ProgressiveStages/actions) reports builds, tests, and automated checks.
 * [Security and Quality](https://github.com/MCEnvision/ProgressiveStages/security) reports dependency, secret, and code scanning results.
-* [3.0.4 Release Record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/release/3.0.4.md) describes the current release and its verification.
+* [3.0.4 Release Record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/release/3.0.4.md) describes the previous release and its verification.
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/progressivestages) and [Modrinth](https://modrinth.com/mod/progressivestages) provide all published mod files.
 * [GitHub Releases](https://github.com/MCEnvision/ProgressiveStages/releases) contains repository release artifacts and notes when available.
 
@@ -41,12 +49,11 @@ Independent downloads from CurseForge and Modrinth are byte-identical. Their SHA
 Search the [issue tracker](https://github.com/MCEnvision/ProgressiveStages/issues) before reporting a problem. Include the exact mod version, NeoForge version, reproducible steps, relevant logs, installed integrations, and whether the failure occurs on a dedicated server, an integrated server, or both.
 
 
-## Current 3.0.5 development
+## 3.0.5 features and verification
 
 The editor and permission repairs in [pull request 55](https://github.com/MCEnvision/ProgressiveStages/pull/55)
-are merged into `master`. Remaining final browser, gameplay, permission and multiplayer verification
-is consolidated in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). This tracking
-change does not mark those checks as passed.
+are merged into `master` and included in the published 3.0.5 release. Issue 56 is closed following
+maintainer acceptance. Earlier observations retain their original limits.
 
 - [Interaction locks](Interaction-Locks)
 - [Selling Bin interaction repair](Selling-Bin-Interaction-Repair)
