@@ -26,7 +26,7 @@ inventory definitions. Selling Bin presets use `tag:c:armors` or `all:*` with th
 Selective item rules require a nonempty held stack, and the optional insertion pairing adds the
 matching `item_into_inventory` rule for an already open menu.
 
-Use the tracked [Easy Builder troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/easy-builder.md)
+Use the tracked [Easy Builder troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/easy-builder/documentation.md)
 for source recovery, validation, and loopback session guidance.
 
 ## Editor repairs and verification
@@ -39,12 +39,6 @@ crafting combinations and destructive conversions are rejected before they repla
 Runtime restrictions check the action selected in the editor. Editor responses also complete while
 the Minecraft window is hidden.
 
-The repair passed 424 Java tests, 154 editor tests and 119 required server GameTests. An earlier
-development candidate passed an authenticated Brave create, configure, validate and apply journey.
-That observation does not establish the complete final candidate browser and gameplay matrix.
-The [verification record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
-separates artifact identities and observed results. The maintainer subsequently approved the
-remaining acceptance in
-[issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). The issue is closed, and the
-[completion record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-completion.md)
-identifies the final published build.
+These repairs are included in 3.0.5 and later releases. See the
+[Easy Builder troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/easy-builder/documentation.md)
+for current use and recovery steps.

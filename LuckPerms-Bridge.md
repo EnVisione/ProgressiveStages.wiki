@@ -48,7 +48,7 @@ Use the bounded permissions capture when diagnosing a provider or stage mapping.
 
 Provider absence, a missing group, or a failed reload leaves the last valid stage state and source configuration intact. Captures contain bounded state and redact sensitive values. Do not share permission trees, credentials, private addresses, whole inventories, or complete TOML files.
 
-See the tracked [LuckPerms troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/luckperms.md) and [verification record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/luckperms-bridge.md) for limits, artifact identities, and the current verification boundary.
+See the tracked [LuckPerms troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/luckperms/documentation.md) for configuration, recovery, and current limits.
 
 ## Current integration verification
 
@@ -57,12 +57,5 @@ published permissions valid when an unrelated player changes a personal stage or
 Native context changes reconcile the affected player without repeatedly responding to the bridge's
 own context notifications.
 
-Tests with LuckPerms 5.4.150 verify independent player permissions and synchronized access across
-survival and creative mode changes. An authenticated player also verified login, synchronized rank
-loss and permanent retention on an earlier development candidate. The maintainer subsequently
-approved the remaining provider, command and multiplayer acceptance
-in [issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56). The
-[completion record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-completion.md)
-identifies the released artifact and distinguishes that acceptance from the recorded test runs. See the
-[current repair evidence](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
-for the exact verification limits.
+These repairs are included in 3.0.5 and later releases. For current configuration and provider
+failure recovery, use the [LuckPerms troubleshooting guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/luckperms/documentation.md).

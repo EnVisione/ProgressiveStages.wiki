@@ -10,14 +10,10 @@ Whole block `all:*` rules now gate empty hand menu opens. Selective item rules r
 
 The artifact above records the earlier interaction repair. [Pull request 55](https://github.com/MCEnvision/ProgressiveStages/pull/55)
 adds the editor and permission corrections, merged as `265c6a00d0987213106f08adcaf0e3dd643141fe`.
-Its [verification record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/editor-repair/README.md)
-identifies the newer testing JAR and the separate development candidate used for authenticated
-gameplay observations.
+The [interaction lock guide](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/troubleshooting/interaction-locks/documentation.md)
+explains current selectors and recovery steps.
 
 With automatic selling enabled, unrestricted carrots sold successfully. Bread sold after a rank
 granted the required stage, then stayed in the player's inventory without increasing sale progress
 after synchronized rank loss. Empty hand menu access remained available under the selective rule.
-The maintainer approved the remaining interaction and multiplayer acceptance in
-[issue 56](https://github.com/MCEnvision/ProgressiveStages/issues/56), which is now closed. The
-[completion record](https://github.com/MCEnvision/ProgressiveStages/blob/master/docs/verification/3.0.5-completion.md)
-identifies the published artifact and preserves the boundaries of the historical observations.
+The interaction behavior is included in 3.0.5 and later releases.
