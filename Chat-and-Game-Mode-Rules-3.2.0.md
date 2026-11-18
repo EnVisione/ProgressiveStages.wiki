@@ -1,8 +1,8 @@
 # Chat and game mode rules in 3.2.0
 
-ProgressiveStages 3.2.0 adds stage rules for player chat, selected chat terms, and automatic grants based on game mode. This page describes the 3.2.0 development build in the [EnVisione repository](https://github.com/EnVisione/ProgressiveStages). It is not a CurseForge or Modrinth release guide. Install the same 3.2.0 build on the server and each client before testing these features.
+ProgressiveStages 3.2.0 adds stage rules for player chat, selected chat terms, and automatic grants based on game mode. [Download the 3.2.0 release on CurseForge](https://www.curseforge.com/minecraft/mc-mods/progressivestages/files/9380815) and install the same version on the server and each client.
 
-The [3.2.0 technical documentation](https://github.com/EnVisione/ProgressiveStages/blob/77cfb6d21841d0f011368945d9d509594a76f0f0/DOCUMENTATION.md#chat-and-game-mode-rules) is the detailed reference for these fields.
+The [3.2.0 technical documentation](https://github.com/EnVisione/ProgressiveStages/blob/neoforge-1.21.1/3.2.0/DOCUMENTATION.md#chat-and-game-mode-rules) is the detailed reference for these fields.
 
 ## Set it up in the editor
 
